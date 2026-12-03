@@ -2,7 +2,7 @@
     {
         "No.APT": "00-0",
         "NOMBRE PROPIETARIO": "                    ",
-        "No.FACTURA": "181126",
+        "No.FACTURA": "031226",
         "MONTO": 0,
         "ABONADO": 0,
         "SALDO": 0
@@ -204,8 +204,8 @@
         "NOMBRE PROPIETARIO": "PEDRO BOADA         ",
         "No.FACTURA": "SA1225",
         "MONTO": 92739,
-        "ABONADO": 60439,
-        "SALDO": 32300
+        "ABONADO": 60639,
+        "SALDO": 32100
     },
     {
         "No.APT": "01-D",
@@ -492,8 +492,8 @@
         "NOMBRE PROPIETARIO": "MIRIAM ROSALES      ",
         "No.FACTURA": "SA1225",
         "MONTO": 21600,
-        "ABONADO": 6400,
-        "SALDO": 15200
+        "ABONADO": 6600,
+        "SALDO": 15000
     },
     {
         "No.APT": "04-C",
@@ -652,8 +652,8 @@
         "NOMBRE PROPIETARIO": "MILITZA VASQUEZ     ",
         "No.FACTURA": "112025",
         "MONTO": 3100,
-        "ABONADO": 500,
-        "SALDO": 2600
+        "ABONADO": 700,
+        "SALDO": 2400
     },
     {
         "No.APT": "05-B",
@@ -884,8 +884,8 @@
         "NOMBRE PROPIETARIO": "JOSEPH MARDELLI     ",
         "No.FACTURA": "SA1225",
         "MONTO": 26300,
-        "ABONADO": 22700,
-        "SALDO": 3600
+        "ABONADO": 22900,
+        "SALDO": 3400
     },
     {
         "No.APT": "06-A",
@@ -980,8 +980,8 @@
         "NOMBRE PROPIETARIO": "SALAH MAKAREN       ",
         "No.FACTURA": "122025",
         "MONTO": 3000,
-        "ABONADO": 900,
-        "SALDO": 2100
+        "ABONADO": 1100,
+        "SALDO": 1900
     },
     {
         "No.APT": "06-B",
@@ -1074,22 +1074,6 @@
     {
         "No.APT": "06-C",
         "NOMBRE PROPIETARIO": "EDGAR GOMEZ         ",
-        "No.FACTURA": "052026",
-        "MONTO": 3400,
-        "ABONADO": 1100,
-        "SALDO": 2300
-    },
-    {
-        "No.APT": "06-C",
-        "NOMBRE PROPIETARIO": "EDGAR GOMEZ         ",
-        "No.FACTURA": "062026",
-        "MONTO": 3000,
-        "ABONADO": 0,
-        "SALDO": 3000
-    },
-    {
-        "No.APT": "06-C",
-        "NOMBRE PROPIETARIO": "EDGAR GOMEZ         ",
         "No.FACTURA": "RASCEN",
         "MONTO": 4200,
         "ABONADO": 4100,
@@ -1100,8 +1084,8 @@
         "NOMBRE PROPIETARIO": "EDGAR GOMEZ         ",
         "No.FACTURA": "072026",
         "MONTO": 3600,
-        "ABONADO": 0,
-        "SALDO": 3600
+        "ABONADO": 700,
+        "SALDO": 2900
     },
     {
         "No.APT": "06-C",
@@ -1242,26 +1226,18 @@
     {
         "No.APT": "07-A",
         "NOMBRE PROPIETARIO": "JESUS APONTE        ",
-        "No.FACTURA": "092026",
-        "MONTO": 3400,
-        "ABONADO": 2900,
-        "SALDO": 500
-    },
-    {
-        "No.APT": "07-A",
-        "NOMBRE PROPIETARIO": "JESUS APONTE        ",
         "No.FACTURA": "102026",
         "MONTO": 4000,
-        "ABONADO": 0,
-        "SALDO": 4000
+        "ABONADO": 500,
+        "SALDO": 3500
     },
     {
         "No.APT": "07-B",
         "NOMBRE PROPIETARIO": "ROBERTO JIMENEZ     ",
         "No.FACTURA": "042026",
         "MONTO": 3100,
-        "ABONADO": 100,
-        "SALDO": 3000
+        "ABONADO": 2100,
+        "SALDO": 1000
     },
     {
         "No.APT": "07-B",
@@ -1314,22 +1290,6 @@
     {
         "No.APT": "07-C",
         "NOMBRE PROPIETARIO": "SANDRA CANACHE      ",
-        "No.FACTURA": "082026",
-        "MONTO": 3500,
-        "ABONADO": 3200,
-        "SALDO": 300
-    },
-    {
-        "No.APT": "07-C",
-        "NOMBRE PROPIETARIO": "SANDRA CANACHE      ",
-        "No.FACTURA": "092026",
-        "MONTO": 3400,
-        "ABONADO": 0,
-        "SALDO": 3400
-    },
-    {
-        "No.APT": "07-C",
-        "NOMBRE PROPIETARIO": "SANDRA CANACHE      ",
         "No.FACTURA": "102026",
         "MONTO": 4000,
         "ABONADO": 0,
@@ -1348,8 +1308,8 @@
         "NOMBRE PROPIETARIO": "NANCY BELLORIN      ",
         "No.FACTURA": "102026",
         "MONTO": 4000,
-        "ABONADO": 0,
-        "SALDO": 4000
+        "ABONADO": 200,
+        "SALDO": 3800
     },
     {
         "No.APT": "08-B",
@@ -1548,8 +1508,8 @@
         "NOMBRE PROPIETARIO": "JACQUELIN LOPEZ     ",
         "No.FACTURA": "SA1225",
         "MONTO": 19100,
-        "ABONADO": 16672,
-        "SALDO": 2428
+        "ABONADO": 16900,
+        "SALDO": 2200
     },
     {
         "No.APT": "09-B",
@@ -1730,18 +1690,10 @@
     {
         "No.APT": "09-D",
         "NOMBRE PROPIETARIO": "ROXANA FIGUEROA     ",
-        "No.FACTURA": "012026",
-        "MONTO": 2800,
-        "ABONADO": 700,
-        "SALDO": 2100
-    },
-    {
-        "No.APT": "09-D",
-        "NOMBRE PROPIETARIO": "ROXANA FIGUEROA     ",
         "No.FACTURA": "022026",
         "MONTO": 3000,
-        "ABONADO": 0,
-        "SALDO": 3000
+        "ABONADO": 2900,
+        "SALDO": 100
     },
     {
         "No.APT": "09-D",
@@ -1820,8 +1772,8 @@
         "NOMBRE PROPIETARIO": "LISETT PEREZ        ",
         "No.FACTURA": "SA1225",
         "MONTO": 92905,
-        "ABONADO": 70705,
-        "SALDO": 22200
+        "ABONADO": 72705,
+        "SALDO": 20200
     },
     {
         "No.APT": "10-D",
@@ -1836,8 +1788,8 @@
         "NOMBRE PROPIETARIO": "JESUS OBANDO        ",
         "No.FACTURA": "SA1225",
         "MONTO": 64605,
-        "ABONADO": 32705,
-        "SALDO": 31900
+        "ABONADO": 36405,
+        "SALDO": 28200
     },
     {
         "No.APT": "10-D",
@@ -1924,8 +1876,8 @@
         "NOMBRE PROPIETARIO": "CRUZ HERNANDEZ      ",
         "No.FACTURA": "102026",
         "MONTO": 4000,
-        "ABONADO": 900,
-        "SALDO": 3100
+        "ABONADO": 1100,
+        "SALDO": 2900
     },
     {
         "No.APT": "11-B",
@@ -2050,14 +2002,6 @@
     {
         "No.APT": "11-D",
         "NOMBRE PROPIETARIO": "PABLO ROSAS         ",
-        "No.FACTURA": "102026",
-        "MONTO": 4000,
-        "ABONADO": 0,
-        "SALDO": 4000
-    },
-    {
-        "No.APT": "12-A",
-        "NOMBRE PROPIETARIO": "Abog. Dora Elena Ban",
         "No.FACTURA": "102026",
         "MONTO": 4000,
         "ABONADO": 0,
@@ -2424,14 +2368,6 @@
         "SALDO": 4000
     },
     {
-        "No.APT": "14-A",
-        "NOMBRE PROPIETARIO": "OMAR MATA           ",
-        "No.FACTURA": "102026",
-        "MONTO": 4000,
-        "ABONADO": 0,
-        "SALDO": 4000
-    },
-    {
         "No.APT": "14-B",
         "NOMBRE PROPIETARIO": "ANDRES VALLERA      ",
         "No.FACTURA": "092026",
@@ -2614,30 +2550,6 @@
         "MONTO": 10200,
         "ABONADO": 0,
         "SALDO": 10200
-    },
-    {
-        "No.APT": "PB-B",
-        "NOMBRE PROPIETARIO": "BETTY FREITES       ",
-        "No.FACTURA": "102026",
-        "MONTO": 4000,
-        "ABONADO": 0,
-        "SALDO": 4000
-    },
-    {
-        "No.APT": "PB-C",
-        "NOMBRE PROPIETARIO": "CESAR TORO          ",
-        "No.FACTURA": "042026",
-        "MONTO": 3100,
-        "ABONADO": 1400,
-        "SALDO": 1700
-    },
-    {
-        "No.APT": "PB-C",
-        "NOMBRE PROPIETARIO": "CESAR TORO          ",
-        "No.FACTURA": "052026",
-        "MONTO": 3400,
-        "ABONADO": 0,
-        "SALDO": 3400
     },
     {
         "No.APT": "PB-C",
